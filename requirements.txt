@@ -1,0 +1,9 @@
+fuxictr==2.3.10
+torch>=2.0
+numpy
+pandas
+polars
+pyarrow
+pyyaml
+scikit-learn
+modelscope
